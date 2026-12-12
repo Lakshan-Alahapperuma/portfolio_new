@@ -8,10 +8,15 @@ export default function Contact() {
   const emailAddress = 'nadunsawumya88@gmail.com'
   const phoneNumber = '0764882674'
   const linkedInUrl = 'https://www.linkedin.com/in/lakshan-alahapperuma-9a038a218/'
-  const address = '392/1 Gangasirigama, Gonagamuwa, Tissamaharama, Sri Lanka'
+  const address = 'Tissamaharama, Sri Lanka'
 
-  const handleCopy = (text, type) => {
-    navigator.clipboard.writeText(text)
+  const handleCopy = async (text, type) => {
+    try {
+      await navigator.clipboard.writeText(text)
+    } catch {
+      setFeedback({ text: 'Copy failed. Please select the contact details manually.', type: 'error' })
+      return
+    }
     setCopiedItem(type)
     setTimeout(() => setCopiedItem(''), 2200)
   }
@@ -52,21 +57,15 @@ export default function Contact() {
   return (
     <section id="contact" className="section" aria-label="Contact Information">
       <div className="container">
-        <div className="section-header">
-          <div className="section-kicker">// 06. GET IN TOUCH</div>
-          <h2 className="section-title">Let's Connect & Collaborate</h2>
-          <p className="section-subtitle">
-            Open to software engineering opportunities, enterprise collaborations, or tech discussions. Feel free to reach out directly.
-          </p>
-        </div>
+        <h2>Let’s talk<span>.</span></h2>
 
         <div className="contact-grid">
           {/* Left Info Panel */}
           <div className="contact-info-panel">
             <div className="contact-status-card">
-              <h3>Direct Contact Channels</h3>
+              <h3>Contact details</h3>
               <p>
-                Currently serving as Software Engineer Intern at NMA Software. Reach out via email, phone, or connect with me on LinkedIn.
+                I’m open to software engineering opportunities and collaborations. Send me an email or connect with me on LinkedIn.
               </p>
 
               <div className="contact-direct-links">
@@ -143,7 +142,7 @@ export default function Contact() {
                       <div className="contact-channel-val">in/lakshan-alahapperuma-9a038a218</div>
                     </div>
                   </div>
-                  <span style={{ color: 'var(--accent-cyan)' }}>↗</span>
+                  <span style={{ color: 'var(--rose)' }}>↗</span>
                 </a>
 
                 {/* Address / Location */}
@@ -156,11 +155,11 @@ export default function Contact() {
                       </svg>
                     </div>
                     <div>
-                      <div className="contact-channel-name">Residential Location</div>
+                      <div className="contact-channel-name">Location</div>
                       <div className="contact-channel-val" style={{ fontSize: '0.85rem' }}>{address}</div>
                     </div>
                   </div>
-                  <span style={{ color: 'var(--accent-emerald)', fontSize: '0.8rem', fontWeight: 600 }}>● Active</span>
+
                 </div>
               </div>
             </div>
@@ -168,8 +167,8 @@ export default function Contact() {
 
           {/* Right Form Panel */}
           <div className="contact-form-card">
-            <h3>Send a Message</h3>
-            <p className="form-subtitle">Drop a note and I will get back to you promptly.</p>
+            <h3>Send a message</h3>
+            <p className="form-subtitle">This form opens a draft in your email app.</p>
 
             {feedback.text && (
               <div className={`form-feedback ${feedback.type}`} role="alert">
@@ -235,7 +234,7 @@ export default function Contact() {
 
               <div className="form-buttons-row">
                 <button type="submit" className="btn btn-primary" style={{ flex: 1 }}>
-                  <span>Send Message</span>
+                  <span>Create email draft</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <line x1="22" y1="2" x2="11" y2="13"></line>
                     <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>

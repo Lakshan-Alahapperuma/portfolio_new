@@ -1,7 +1,7 @@
 export default function Skills() {
   const skillCategories = [
     {
-      category: 'Frontend Engineering',
+      category: 'Frontend & 3D',
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
@@ -10,12 +10,12 @@ export default function Skills() {
         </svg>
       ),
       skills: [
-        'React.js',
-        'Next.js',
-        'JavaScript (ES6+)',
-        'Cascading Style Sheets (CSS)',
-        'HTML5 Semantic Markup',
-        'Responsive UI Design'
+        'React.js & Next.js',
+        'JavaScript & TypeScript',
+        'Three.js & React Three Fiber',
+        'HTML & CSS',
+        'Responsive design',
+        'Vite'
       ]
     },
     {
@@ -29,32 +29,35 @@ export default function Skills() {
         </svg>
       ),
       skills: [
-        'Java Spring Boot',
-        'NestJS',
-        'PHP',
-        'RESTful API Services',
-        'MySQL Relational Databases',
-        'Node.js & Backend Integration'
+        'Java & Spring Boot',
+        'Node.js & NestJS',
+        'Object-oriented PHP',
+        'Python & FastAPI',
+        'REST APIs & WebSockets',
+        'MySQL, PostgreSQL & Prisma',
+        'Redis'
       ]
     },
     {
-      category: 'DevOps & Deployment',
+      category: 'AI & tools',
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
         </svg>
       ),
       skills: [
-        'Git Version Control',
-        'Bitbucket Repositories',
-        'Netlify Hosting',
-        'DailyRazor Deployment',
-        'Postman API Testing',
-        'VS Code & CLI Workflows'
+        'Git & Bitbucket',
+        'GitHub',
+        'Gemini & OpenAI embeddings',
+        'Hybrid search & RAG',
+        'Turborepo',
+        'Netlify',
+        'DailyRazor',
+        'VS Code & CLI'
       ]
     },
     {
-      category: 'Software Engineering Competencies',
+      category: 'Testing & teamwork',
       icon: (
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
@@ -62,12 +65,12 @@ export default function Skills() {
         </svg>
       ),
       skills: [
-        'Full-Stack Architecture',
-        'Bug Diagnosis & Resolution',
-        'Feature QA & Testing',
-        'Source Code Management',
-        'API Contract Integration',
-        'Agile Collaboration'
+        'Postman',
+        'Feature testing',
+        'Debugging',
+        'API integration',
+        'Code review',
+        'Agile collaboration'
       ]
     }
   ]
@@ -75,13 +78,7 @@ export default function Skills() {
   return (
     <section id="skills" className="section" aria-label="Technical Skills">
       <div className="container">
-        <div className="section-header">
-          <div className="section-kicker">// 02. TECHNICAL SKILLS</div>
-          <h2 className="section-title">Technical Arsenal & Tooling</h2>
-          <p className="section-subtitle">
-            Core technologies and development workflows I apply daily in professional enterprise and web environments.
-          </p>
-        </div>
+        <h2>Technical skills<span>.</span></h2>
 
         <div className="skills-categories-grid">
           {skillCategories.map((group) => (

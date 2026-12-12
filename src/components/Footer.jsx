@@ -16,7 +16,7 @@ export default function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <h4>Lakshan Alahapperuma</h4>
-            <p>Software Engineer Intern at NMA Software · Full-Stack Developer · BSc (Hons) CS Undergrad</p>
+            <p>Software Engineer Intern at NMA Software · Full-Stack Developer · Computer Science at Uva Wellassa University</p>
           </div>
 
           <nav className="footer-nav" aria-label="Footer Navigation">
@@ -25,8 +25,9 @@ export default function Footer() {
             <a href="#projects">Projects</a>
             <a href="#education">Education</a>
             <a href="#timeline">Experience</a>
+            <a href="#research">Research</a>
             <a href="#contact">Contact</a>
-            <a href="./resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+            <a href="./resume.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
             <a href="https://github.com/Lakshan-Alahapperuma" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/lakshan-alahapperuma-9a038a218/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </nav>
@@ -45,10 +46,10 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <p className="footer-copy">
-            © {year} Lakshan Alahapperuma. All rights reserved. Designed & coded with passion.
+            © {year} Lakshan Alahapperuma. All rights reserved.
           </p>
           <div className="footer-tech-stack">
-            <span>React.js · Three.js · Vite</span>
+            <span>React.js · Vite</span>
           </div>
         </div>
       </div>

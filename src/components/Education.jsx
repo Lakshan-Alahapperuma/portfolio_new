@@ -12,60 +12,24 @@ export default function Education() {
   return (
     <section id="education" className="section" aria-label="Academic Education">
       <div className="container">
-        <div className="section-header">
-          <div className="section-kicker">// 05. ACADEMIC EDUCATION</div>
-          <h2 className="section-title">Education & Studies</h2>
-          <p className="section-subtitle">
-            Formal computational foundation and academic curriculum in computer science and software development.
-          </p>
-        </div>
+        <h2>Education<span>.</span></h2>
 
-        <div style={{ maxWidth: '840px', margin: '0 auto' }}>
-          <div className="timeline-entry" style={{ padding: '2.25rem' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1rem' }}>
-              <div>
-                <span className="timeline-date-pill">December 2023 — December 2027</span>
-                <h3 className="timeline-role" style={{ fontSize: '1.45rem', marginTop: '0.25rem' }}>
-                  Bachelor of Science (Hons), Computer Science
-                </h3>
-                <div className="timeline-organization" style={{ fontSize: '1.05rem' }}>
-                  Uva Wellassa University of Sri Lanka
-                </div>
-              </div>
-              <div style={{
-                width: '46px',
-                height: '46px',
-                borderRadius: 'var(--radius-sm)',
-                background: 'rgba(56, 189, 248, 0.1)',
-                border: '1px solid rgba(56, 189, 248, 0.25)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: 'var(--accent-cyan)'
-              }}>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                </svg>
-              </div>
+        <div className="timeline-entry">
+          <span className="timeline-date-pill">December 2023 — Expected December 2027</span>
+          <h3>Bachelor of Science (Hons), Computer Science</h3>
+          <p>Uva Wellassa University of Sri Lanka</p>
+          <article id="research">
+            <div className="research-heading">
+              <span>Research project</span>
+              <span className="research-status">Ongoing</span>
             </div>
-
-            <p className="timeline-desc" style={{ fontSize: '0.98rem', marginBottom: '1.25rem' }}>
-              Pursuing a comprehensive 4-year honours degree program covering software engineering paradigms, distributed architectures, algorithms, modern web frameworks, and enterprise database systems.
-            </p>
-
-            <div style={{ paddingTop: '1rem', borderTop: '1px solid var(--border)' }}>
-              <div style={{ fontSize: '0.85rem', fontWeight: '600', color: '#fff', marginBottom: '0.65rem' }}>
-                Key Academic Competencies & Coursework:
-              </div>
-              <div className="education-courses-wrap">
-                {courses.map((course) => (
-                  <span key={course} className="course-chip">
-                    {course}
-                  </span>
-                ))}
-              </div>
-            </div>
+            <h3>Risk-Based Prioritization of Vulnerable Dependencies in Rust Projects Using Dependency Graphs and Static-Dynamic Analysis</h3>
+            <p>Which vulnerable dependencies should a Rust developer address first, and why? I’m studying how to explain those priorities using dependency graphs, static analysis and dynamic analysis. I’m also investigating how large language models can help locate vulnerable functions.</p>
+            <p>I’m designing comparative experiments to evaluate the risk rankings and the evidence that a project’s code can reach a vulnerable function.</p>
+          </article>
+          <h4>Coursework</h4>
+          <div className="project-tags-list">
+            {courses.map(course => <span key={course}>{course}</span>)}
           </div>
         </div>
       </div>

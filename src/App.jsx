@@ -1,9 +1,10 @@
+import Studio from './components/Studio'
+import ScrollProcessor from './components/ScrollProcessor'
 import { useState, useEffect } from 'react'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
-import Projects from './components/Projects'
 import Education from './components/Education'
 import Experience from './components/Experience'
 import Contact from './components/Contact'
@@ -29,13 +30,16 @@ function App() {
   return (
     <div className="portfolio">
       <Header navOpen={navOpen} toggleNav={toggleNav} scrolled={scrolled} />
+      <ScrollProcessor />
       <main id="main">
         <Hero />
         <About />
+        <section id="projects" aria-label="Project showcase">
+          <Studio />
+        </section>
         <Skills />
-        <Projects />
-        <Education />
         <Experience />
+        <Education />
         <Contact />
       </main>
       <Footer />
